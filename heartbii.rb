@@ -1,19 +1,25 @@
 class Heartbii < Formula
   desc "Keeps your Mac awake while AI coding agents work"
   homepage "https://github.com/trickylab/heartbii"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
+
+  bottle do
+    root_url "https://github.com/trickylab/heartbii/releases/download/v0.1.1"
+    sha256 cellar: :any_skip_relocation, arm64_big_sur: "3efa0d7f4f656044a2e6bd3d8874f6353ecf05550d884a6efa4be1ae067b9ca0"
+    sha256 cellar: :any_skip_relocation, big_sur:       "53cc7850c635470080027c7a088079d8205ecbac5107bff1fd421f15b9bf5aff"
+  end
 
   depends_on :macos
 
   on_macos do
     on_arm do
-      url "https://github.com/trickylab/heartbii/releases/download/v0.1.0/heartbii-v0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "f984291a1b0cbbfc86e3171f8d3af15ca18fa17d89a8ee143ad61aecc6a95699"
+      url "https://github.com/trickylab/heartbii/releases/download/v0.1.1/heartbii-v0.1.1-aarch64-apple-darwin.tar.gz"
+      sha256 "f88fc46d95f0c8f24e144988943e8bbb861ad83ea6bddac7f5ed49ec0186123e"
     end
     on_intel do
-      url "https://github.com/trickylab/heartbii/releases/download/v0.1.0/heartbii-v0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "f2ebe4cded8022e83cc9b5e9718822b8b2cfd49c32c5bab7027f24f08fa0ccbb"
+      url "https://github.com/trickylab/heartbii/releases/download/v0.1.1/heartbii-v0.1.1-x86_64-apple-darwin.tar.gz"
+      sha256 "b2b7006872c9a9623c2b4c4f49b9c0d0759e099fd74f5fd3edd579e30e72f2b9"
     end
   end
 
